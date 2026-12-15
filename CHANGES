@@ -1,0 +1,3 @@
+1.0.0 2026-12-15
+  - Initial BIDS release. Converted 20 EEGLAB segments from Zenodo record
+    10.5281/zenodo.6501824 to BrainVision format.

@@ -1,0 +1,58 @@
+# HDOA (Castelnovo et al., 2022)
+
+This is a derivative dataset. It contains 20 four-minute segments of high-density EEG and polysomnographic recordings extracted from two full-night sleep recordings of one participant with confusional arousal, a Disorder of Arousal (DOA) from non-REM sleep.
+
+## Source
+
+- Registry record: Zenodo, DOI 10.5281/zenodo.6501824 (version 1, deposited 2022-04-28)
+- Registry title: HDOA
+- License: Creative Commons Attribution-NonCommercial 4.0 International (CC-BY-NC-4.0)
+- Authors: Anna Castelnovo, Julian Amaker, Massimo Maiolo, Ninfa Amato, Matteo Pereno, Silvia Riccardi, Andrea Danani, Simone Ulzega, Mauro Manconi
+- Associated publication: Castelnovo A et al. "High-density EEG power topography and connectivity during confusional arousal." Cortex. 2022. doi:10.1016/j.cortex.2022.05.021
+
+## Dataset description
+
+- 1 participant (sub-01; labelled P_18 in upstream source)
+- 2 recording sessions: ses-BSL (first recording night) and ses-SAS (second recording night)
+- ses-BSL: 11 segments (runs 01–11)
+- ses-SAS: 9 segments (runs 01–09)
+- Each segment: 240 seconds (3 minutes before motor onset to 1 minute after motor onset of a confusional arousal episode)
+- Recording system: EGI Geodesic high-density EEG with auxiliary polysomnographic channels
+- EEG channels (EEG): E1–E256 (256 high-density EEG electrodes), Cz (reference)
+- EOG channels (EOG): ROEG (right outer eye), LEOG (left outer eye)
+- EMG channels (EMG): CHIN (submentalis), RLEG (right tibialis anterior), LLEG (left tibialis anterior), RARM (right arm), LARM (left arm)
+- ECG channel (ECG): ECG
+- Sampling rate: 500 Hz
+- Total recorded time: 20 segments × 240 s = 4800 s (approximately 1.33 hours)
+
+## Session labels
+
+The session labels BSL and SAS are taken verbatim from the upstream source (Zenodo). The Zenodo record identifies BSL as the first recording night and SAS as the second recording night. The upstream source does not define abbreviations for BSL and SAS beyond "first night" and "second night."
+
+## Temporal structure
+
+The motor onset of each confusional arousal episode occurs at t = 180.0 s within each segment (3 minutes from segment start). No event markers encoding the motor onset are present in the original EEGLAB files; this timing is stated in the Zenodo record description.
+
+## Ethics
+
+No ethics approval statement was found in the Zenodo record. The associated publication (Cortex, 2022) was not accessible in full text at the time of conversion; the upstream authors should be contacted at anna.castelnovo@eoc.ch for ethics documentation.
+
+## Derivative scope
+
+The raw full-night recordings from which these segments were extracted are not included in the upstream Zenodo deposit. This dataset contains only the 20 extracted segments. The EEGLAB files in the upstream record were converted to BrainVision format for BIDS compliance.
+
+## Conversion notes
+
+- Source format: EEGLAB .set/.fdt
+- Converted to: BrainVision (.vhdr/.vmrk/.eeg)
+- Channel types were assigned from channel names (E1–E256 → EEG; Cz → EEG; ROEG/LEOG → EOG; CHIN/RLEG/LLEG/RARM/LARM → EMG; ECG → ECG)
+- The boundary annotation present in each EEGLAB file was removed during conversion; it marked the full 240-second segment and carried no clinical information
+- No filtering, re-referencing, or other processing was applied during format conversion
+
+
+References
+----------
+Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896).https://doi.org/10.21105/joss.01896
+
+Pernet, C. R., Appelhoff, S., Gorgolewski, K. J., Flandin, G., Phillips, C., Delorme, A., Oostenveld, R. (2019). EEG-BIDS, an extension to the brain imaging data structure for electroencephalography. Scientific Data, 6, 103.https://doi.org/10.1038/s41597-019-0104-8
+

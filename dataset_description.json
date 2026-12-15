@@ -1,0 +1,36 @@
+{
+    "Name": "HDOA (Castelnovo et al., 2022)",
+    "BIDSVersion": "1.9.0",
+    "DatasetType": "derivative",
+    "License": "CC-BY-NC-4.0",
+    "Authors": [
+        "Anna Castelnovo",
+        "Julian Amaker",
+        "Massimo Maiolo",
+        "Ninfa Amato",
+        "Matteo Pereno",
+        "Silvia Riccardi",
+        "Andrea Danani",
+        "Simone Ulzega",
+        "Mauro Manconi"
+    ],
+    "HowToAcknowledge": "Cite the associated publication: Castelnovo A, Amacker J, Maiolo M, Amato N, Pereno M, Riccardi S, Danani A, Ulzega S, Manconi M. High-density EEG power topography and connectivity during confusional arousal. Cortex. 2022; doi:10.1016/j.cortex.2022.05.021",
+    "ReferencesAndLinks": [
+        "https://doi.org/10.1016/j.cortex.2022.05.021",
+        "https://zenodo.org/record/6501824"
+    ],
+    "GeneratedBy": [
+        {
+            "Name": "Manual segmentation",
+            "Description": "Twenty 4-minute segments (3 min before to 1 min after motor onset) were extracted from two full-night high-density EEG recordings of one participant with confusional arousal disorder. Segmentation was performed by the original authors."
+        }
+    ],
+    "SourceDatasets": [
+        {
+            "DOI": "10.5281/zenodo.6501824",
+            "URL": "https://zenodo.org/record/6501824",
+            "Version": "1"
+        }
+    ],
+    "Version": "1.0.0"
+}

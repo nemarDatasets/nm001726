@@ -1,0 +1,19 @@
+{
+  "TaskName": "sleep",
+  "Manufacturer": "Brain Products",
+  "PowerLineFrequency": 50,
+  "SamplingFrequency": 500.0,
+  "SoftwareFilters": "n/a",
+  "RecordingDuration": 239.998,
+  "RecordingType": "continuous",
+  "EEGReference": "Cz",
+  "EEGGround": "n/a",
+  "EEGPlacementScheme": "High-density EGI Geodesic array (256 EEG electrodes)",
+  "EEGChannelCount": 257,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 1,
+  "EMGChannelCount": 5,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "Notes": "Segment extracted 3 min before to 1 min after motor onset of a confusional arousal episode (motor onset at t=180.0 s). Source: upstream segment SAS_P_18_seg7. No event markers present."
+}
