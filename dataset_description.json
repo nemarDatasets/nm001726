@@ -3,7 +3,9 @@
     "BIDSVersion": "1.9.0",
     "DatasetType": "derivative",
     "License": "CC-BY-NC-4.0",
-    "EthicsApprovals": "All study procedures were reviewed and approved by the local Independent Ethics Committee \"Comitato Etico Cantonale\" (2017-01788 e n.3282; approval date: 15.12.2017), according to the regulatory requirements of Switzerland. The child and his parents provided written consent prior to the beginning of the study.",
+    "EthicsApprovals": [
+        "All study procedures were reviewed and approved by the local Independent Ethics Committee \"Comitato Etico Cantonale\" (2017-01788 e n.3282; approval date: 15.12.2017), according to the regulatory requirements of Switzerland. The child and his parents provided written consent prior to the beginning of the study."
+    ],
     "Authors": [
         "Anna Castelnovo",
         "Julian Amaker",
