@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "HDOA (Castelnovo et al., 2022)",
+  "description": "A derivative BIDS EEG dataset of 20 four-minute high-density EEG segments (257 EEG channels plus EOG, EMG and ECG) extracted from two full-night sleep recordings of one child with confusional arousal, a non-REM sleep arousal disorder. Each segment spans 3 minutes before to 1 minute after motor onset of an episode. The data were converted from EEGLAB to BrainVision format without any signal processing.",
+  "methods_description": "Segments of 240 s were extracted from two full-night high-density EEG recordings (500 Hz sampling rate; 257 EEG, 2 EOG, 5 EMG and 1 ECG channels). The original EEGLAB .set/.fdt files were converted to BrainVision format for BIDS compliance without filtering or re-referencing.",
+  "license": "CC-BY-NC-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Anna Castelnovo": {
       "orcid": "0000-0002-8875-9657"
@@ -14,6 +19,30 @@
     "Simone Ulzega": {},
     "Mauro Manconi": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "high-density EEG"
+    },
+    {
+      "term": "confusional arousal"
+    },
+    {
+      "term": "parasomnia"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.6501824",
@@ -46,14 +75,11 @@
       "relation_type": "References"
     }
   ],
-  "title": "HDOA (Castelnovo et al., 2022)",
-  "license": "CC-BY-NC-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "2.37 GB (21 files)"
   ],
@@ -64,31 +90,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "A derivative dataset of twenty 4-minute high-density EEG and polysomnographic segments extracted from two full-night recordings of a single participant with confusional arousal, a non-REM disorder of arousal. Each segment spans 3 minutes before to 1 minute after motor onset of an episode. Recordings used a 256-channel EGI Geodesic system with EOG, EMG and ECG channels, sampled at 500 Hz.",
-  "methods_description": "Segments were extracted by the original authors from two full-night high-density EEG recordings (EGI Geodesic, 256 channels, 500 Hz, plus auxiliary polysomnographic channels). The EEGLAB .set/.fdt files were converted to BrainVision format for BIDS compliance without filtering or re-referencing. Channel types were assigned from channel names.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "high-density EEG"
-    },
-    {
-      "term": "confusional arousal"
-    },
-    {
-      "term": "disorders of arousal"
-    },
-    {
-      "term": "Polysomnography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D017286"
-    },
-    {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    }
-  ],
-  "source_hash": "e9cbeb8da48a8dbfcb8143b5e51deba53008e2b42f1081eea4de3aeb9c8ddc71"
+  "source_hash": "52390c2b5d30795194948d612eca46e3841d994391f1e0dd576062e5df2720a1"
 }
