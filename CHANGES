@@ -1,3 +1,7 @@
-1.0.0 2026-12-15
+1.0.1	2026-12-20
+	- Added the verified Comitato Etico Cantonale approval to dataset_description.json and README.
+	- Corrected README recording-level inventory and synchronized the dataset version.
+
+1.0.0	2026-12-15
   - Initial BIDS release. Converted 20 EEGLAB segments from Zenodo record
     10.5281/zenodo.6501824 to BrainVision format.

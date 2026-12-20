@@ -1,58 +1,93 @@
 # HDOA (Castelnovo et al., 2022)
 
-This is a derivative dataset. It contains 20 four-minute segments of high-density EEG and polysomnographic recordings extracted from two full-night sleep recordings of one participant with confusional arousal, a Disorder of Arousal (DOA) from non-REM sleep.
+This is a derivative BIDS EEG dataset containing 20 four-minute segments extracted from two full-night sleep recordings of one participant with confusional arousal, a disorder of arousal from non-REM sleep. `DatasetType` is `derivative` in `dataset_description.json`, and this README uses the same classification.
 
-## Source
+## Source and provenance
 
-- Registry record: Zenodo, DOI 10.5281/zenodo.6501824 (version 1, deposited 2022-04-28)
-- Registry title: HDOA
-- License: Creative Commons Attribution-NonCommercial 4.0 International (CC-BY-NC-4.0)
-- Authors: Anna Castelnovo, Julian Amaker, Massimo Maiolo, Ninfa Amato, Matteo Pereno, Silvia Riccardi, Andrea Danani, Simone Ulzega, Mauro Manconi
-- Associated publication: Castelnovo A et al. "High-density EEG power topography and connectivity during confusional arousal." Cortex. 2022. doi:10.1016/j.cortex.2022.05.021
+- Upstream dataset: HDOA, Zenodo record 6501824, DOI [10.5281/zenodo.6501824](https://doi.org/10.5281/zenodo.6501824), version 1, deposited 2022-04-28.
+- Associated publication: Castelnovo A et al., “High-density EEG power topography and connectivity during confusional arousal,” *Cortex* (2022), DOI [10.1016/j.cortex.2022.05.021](https://doi.org/10.1016/j.cortex.2022.05.021).
+- Upstream source files were EEGLAB `.set`/`.fdt` files. They were converted to BrainVision `.vhdr`/`.vmrk`/`.eeg` files for BIDS compliance without filtering, re-referencing, or other signal processing.
+- The upstream deposit contains 11 segments from the first recording night (`BSL`) and 9 from the second (`SAS`).
 
-## Dataset description
+## Participants and sessions
 
-- 1 participant (sub-01; labelled P_18 in upstream source)
-- 2 recording sessions: ses-BSL (first recording night) and ses-SAS (second recording night)
-- ses-BSL: 11 segments (runs 01–11)
-- ses-SAS: 9 segments (runs 01–09)
-- Each segment: 240 seconds (3 minutes before motor onset to 1 minute after motor onset of a confusional arousal episode)
-- Recording system: EGI Geodesic high-density EEG with auxiliary polysomnographic channels
-- EEG channels (EEG): E1–E256 (256 high-density EEG electrodes), Cz (reference)
-- EOG channels (EOG): ROEG (right outer eye), LEOG (left outer eye)
-- EMG channels (EMG): CHIN (submentalis), RLEG (right tibialis anterior), LLEG (left tibialis anterior), RARM (right arm), LARM (left arm)
-- ECG channel (ECG): ECG
-- Sampling rate: 500 Hz
-- Total recorded time: 20 segments × 240 s = 4800 s (approximately 1.33 hours)
+- Exact subject inventory: `sub-01` (upstream participant label `P_18`); 1 participant total.
+- Exact session inventory: `ses-BSL` (11 recordings, runs 01–11) and `ses-SAS` (9 recordings, runs 01–09).
+- The session labels `BSL` and `SAS` are retained from the upstream source; Zenodo describes them as the first and second recording nights, respectively.
 
-## Session labels
+## Recordings
 
-The session labels BSL and SAS are taken verbatim from the upstream source (Zenodo). The Zenodo record identifies BSL as the first recording night and SAS as the second recording night. The upstream source does not define abbreviations for BSL and SAS beyond "first night" and "second night."
+Every recording has 265 channels in its `*_channels.tsv` and BrainVision header: 257 EEG channels (E1–E256 plus Cz), 2 EOG channels (ROEG and LEOG), 5 EMG channels (CHIN, RLEG, LLEG, RARM, LARM), and 1 ECG channel (ECG). Every EEG sidecar reports a 500 Hz sampling frequency and a 239.998-second recording duration (the nominal segment duration is 240 seconds).
 
-## Temporal structure
+| Subject | Session | Run | Recording | Channels | Sampling rate |
+|---|---|---:|---|---:|---:|
+| sub-01 | ses-BSL | 01 | `sub-01_ses-BSL_task-sleep_run-01_eeg` | 265 | 500 Hz |
+| sub-01 | ses-BSL | 02 | `sub-01_ses-BSL_task-sleep_run-02_eeg` | 265 | 500 Hz |
+| sub-01 | ses-BSL | 03 | `sub-01_ses-BSL_task-sleep_run-03_eeg` | 265 | 500 Hz |
+| sub-01 | ses-BSL | 04 | `sub-01_ses-BSL_task-sleep_run-04_eeg` | 265 | 500 Hz |
+| sub-01 | ses-BSL | 05 | `sub-01_ses-BSL_task-sleep_run-05_eeg` | 265 | 500 Hz |
+| sub-01 | ses-BSL | 06 | `sub-01_ses-BSL_task-sleep_run-06_eeg` | 265 | 500 Hz |
+| sub-01 | ses-BSL | 07 | `sub-01_ses-BSL_task-sleep_run-07_eeg` | 265 | 500 Hz |
+| sub-01 | ses-BSL | 08 | `sub-01_ses-BSL_task-sleep_run-08_eeg` | 265 | 500 Hz |
+| sub-01 | ses-BSL | 09 | `sub-01_ses-BSL_task-sleep_run-09_eeg` | 265 | 500 Hz |
+| sub-01 | ses-BSL | 10 | `sub-01_ses-BSL_task-sleep_run-10_eeg` | 265 | 500 Hz |
+| sub-01 | ses-BSL | 11 | `sub-01_ses-BSL_task-sleep_run-11_eeg` | 265 | 500 Hz |
+| sub-01 | ses-SAS | 01 | `sub-01_ses-SAS_task-sleep_run-01_eeg` | 265 | 500 Hz |
+| sub-01 | ses-SAS | 02 | `sub-01_ses-SAS_task-sleep_run-02_eeg` | 265 | 500 Hz |
+| sub-01 | ses-SAS | 03 | `sub-01_ses-SAS_task-sleep_run-03_eeg` | 265 | 500 Hz |
+| sub-01 | ses-SAS | 04 | `sub-01_ses-SAS_task-sleep_run-04_eeg` | 265 | 500 Hz |
+| sub-01 | ses-SAS | 05 | `sub-01_ses-SAS_task-sleep_run-05_eeg` | 265 | 500 Hz |
+| sub-01 | ses-SAS | 06 | `sub-01_ses-SAS_task-sleep_run-06_eeg` | 265 | 500 Hz |
+| sub-01 | ses-SAS | 07 | `sub-01_ses-SAS_task-sleep_run-07_eeg` | 265 | 500 Hz |
+| sub-01 | ses-SAS | 08 | `sub-01_ses-SAS_task-sleep_run-08_eeg` | 265 | 500 Hz |
+| sub-01 | ses-SAS | 09 | `sub-01_ses-SAS_task-sleep_run-09_eeg` | 265 | 500 Hz |
 
-The motor onset of each confusional arousal episode occurs at t = 180.0 s within each segment (3 minutes from segment start). No event markers encoding the motor onset are present in the original EEGLAB files; this timing is stated in the Zenodo record description.
+Segments span 3 minutes before to 1 minute after motor onset of a confusional arousal episode. Motor onset is therefore at 180 seconds from the start of each segment; no event marker encoding that onset is present in the source recordings.
 
 ## Ethics
 
-No ethics approval statement was found in the Zenodo record. The associated publication (Cortex, 2022) was not accessible in full text at the time of conversion; the upstream authors should be contacted at anna.castelnovo@eoc.ch for ethics documentation.
+The associated publication states: all study procedures were reviewed and approved by the local Independent Ethics Committee “Comitato Etico Cantonale” (2017-01788 e n.3282; approval date: 15.12.2017), according to the regulatory requirements of Switzerland. The child and his parents provided written consent before the study began. This verified approval is recorded in `dataset_description.json` under `EthicsApprovals`. The Zenodo record provides the data provenance and license but does not itself state the ethics approval.
+
+## License and citation
+
+This dataset is distributed under Creative Commons Attribution-NonCommercial 4.0 International (CC-BY-NC-4.0). Cite the associated Cortex publication and the Zenodo record when using the data.
 
 ## Derivative scope
 
-The raw full-night recordings from which these segments were extracted are not included in the upstream Zenodo deposit. This dataset contains only the 20 extracted segments. The EEGLAB files in the upstream record were converted to BrainVision format for BIDS compliance.
+Only the 20 extracted segments are included here. The original full-night recordings are not included. The conversion removed the EEGLAB boundary annotation because it marked the full segment and carried no clinical information; no filtering or re-referencing was applied.
 
-## Conversion notes
+## Directory layout
 
-- Source format: EEGLAB .set/.fdt
-- Converted to: BrainVision (.vhdr/.vmrk/.eeg)
-- Channel types were assigned from channel names (E1–E256 → EEG; Cz → EEG; ROEG/LEOG → EOG; CHIN/RLEG/LLEG/RARM/LARM → EMG; ECG → ECG)
-- The boundary annotation present in each EEGLAB file was removed during conversion; it marked the full 240-second segment and carried no clinical information
-- No filtering, re-referencing, or other processing was applied during format conversion
+```text
+.
+├── CHANGES
+├── LICENSE
+├── README
+├── dataset_description.json
+├── participants.json
+├── participants.tsv
+├── sub-01/
+│   ├── ses-BSL/
+│   │   ├── sub-01_ses-BSL_scans.tsv
+│   │   └── eeg/
+│   │       ├── sub-01_ses-BSL_space-CapTrak_coordsystem.json
+│   │       ├── sub-01_ses-BSL_space-CapTrak_electrodes.json
+│   │       ├── sub-01_ses-BSL_space-CapTrak_electrodes.tsv
+│   │       └── sub-01_ses-BSL_task-sleep_run-01 through run-11 files
+│   └── ses-SAS/
+│       ├── sub-01_ses-SAS_scans.tsv
+│       └── eeg/
+│           ├── sub-01_ses-SAS_space-CapTrak_coordsystem.json
+│           ├── sub-01_ses-SAS_space-CapTrak_electrodes.json
+│           ├── sub-01_ses-SAS_space-CapTrak_electrodes.tsv
+│           └── sub-01_ses-SAS_task-sleep_run-01 through run-09 files
+```
 
+Each recording run has one `.eeg`, `.vhdr`, `.vmrk`, `.json`, and `_channels.tsv` file. There is no `derivatives/` directory in this dataset.
 
-References
-----------
-Appelhoff, S., Sanderson, M., Brooks, T., Vliet, M., Quentin, R., Holdgraf, C., Chaumon, M., Mikulan, E., Tavabi, K., Höchenberger, R., Welke, D., Brunner, C., Rockhill, A., Larson, E., Gramfort, A. and Jas, M. (2019). MNE-BIDS: Organizing electrophysiological data into the BIDS format and facilitating their analysis. Journal of Open Source Software 4: (1896).https://doi.org/10.21105/joss.01896
+## References
 
-Pernet, C. R., Appelhoff, S., Gorgolewski, K. J., Flandin, G., Phillips, C., Delorme, A., Oostenveld, R. (2019). EEG-BIDS, an extension to the brain imaging data structure for electroencephalography. Scientific Data, 6, 103.https://doi.org/10.1038/s41597-019-0104-8
-
+- Castelnovo A et al. (2022). “High-density EEG power topography and connectivity during confusional arousal.” *Cortex*. DOI: [10.1016/j.cortex.2022.05.021](https://doi.org/10.1016/j.cortex.2022.05.021).
+- Zenodo record HDOA, DOI: [10.5281/zenodo.6501824](https://doi.org/10.5281/zenodo.6501824).
+- Appelhoff S et al. (2019). MNE-BIDS. *Journal of Open Source Software*, 4, 1896. DOI: [10.21105/joss.01896](https://doi.org/10.21105/joss.01896).
+- Pernet CR et al. (2019). EEG-BIDS. *Scientific Data*, 6, 103. DOI: [10.1038/s41597-019-0104-8](https://doi.org/10.1038/s41597-019-0104-8).

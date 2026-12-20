@@ -3,6 +3,7 @@
     "BIDSVersion": "1.9.0",
     "DatasetType": "derivative",
     "License": "CC-BY-NC-4.0",
+    "EthicsApprovals": "All study procedures were reviewed and approved by the local Independent Ethics Committee \"Comitato Etico Cantonale\" (2017-01788 e n.3282; approval date: 15.12.2017), according to the regulatory requirements of Switzerland. The child and his parents provided written consent prior to the beginning of the study.",
     "Authors": [
         "Anna Castelnovo",
         "Julian Amaker",
@@ -14,7 +15,7 @@
         "Simone Ulzega",
         "Mauro Manconi"
     ],
-    "HowToAcknowledge": "Cite the associated publication: Castelnovo A, Amacker J, Maiolo M, Amato N, Pereno M, Riccardi S, Danani A, Ulzega S, Manconi M. High-density EEG power topography and connectivity during confusional arousal. Cortex. 2022; doi:10.1016/j.cortex.2022.05.021",
+    "HowToAcknowledge": "Cite the associated publication: Castelnovo A, Amaker J, Maiolo M, Amato N, Pereno M, Riccardi S, Danani A, Ulzega S, Manconi M. High-density EEG power topography and connectivity during confusional arousal. Cortex. 2022; doi:10.1016/j.cortex.2022.05.021",
     "ReferencesAndLinks": [
         "https://doi.org/10.1016/j.cortex.2022.05.021",
         "https://zenodo.org/record/6501824"
@@ -32,5 +33,5 @@
             "Version": "1"
         }
     ],
-    "Version": "1.0.0"
+    "Version": "1.0.1"
 }
