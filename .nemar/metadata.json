@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "HDOA (Castelnovo et al., 2022)",
-  "description": "A derivative BIDS EEG dataset containing twenty 4-minute high-density EEG segments (257 EEG channels plus EOG, EMG and ECG) extracted from two full-night sleep recordings of one child with confusional arousal, a non-REM arousal disorder. Each segment spans 3 minutes before to 1 minute after motor onset of an episode. The data were converted from EEGLAB to BrainVision format without filtering or re-referencing.",
-  "methods_description": "Twenty 4-minute segments were extracted by the original authors from two full-night high-density EEG recordings (11 from the first night, 9 from the second) sampled at 500 Hz. Each recording has 265 channels: 257 EEG, 2 EOG, 5 EMG and 1 ECG. Upstream EEGLAB .set/.fdt files were converted to BrainVision format for BIDS compliance with no signal processing.",
+  "description": "A derivative BIDS EEG dataset of 20 four-minute high-density EEG segments (257 EEG channels plus EOG, EMG and ECG) taken from two full-night sleep recordings of one participant with confusional arousal, a non-REM arousal disorder. Each segment runs from 3 minutes before to 1 minute after motor onset of an episode. The segments were converted from EEGLAB format to BrainVision format without any signal processing.",
+  "methods_description": "Twenty 4-minute segments (11 from the first recording night and 9 from the second) were extracted from full-night high-density EEG recordings sampled at 500 Hz. They were converted from EEGLAB .set/.fdt to BrainVision format with no filtering or re-referencing. Each recording has 265 channels: 257 EEG, 2 EOG, 5 EMG and 1 ECG.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -30,13 +30,13 @@
       "term": "confusional arousal"
     },
     {
-      "term": "sleep"
-    },
-    {
       "term": "parasomnia"
     },
     {
-      "term": "disorders of arousal"
+      "term": "sleep"
+    },
+    {
+      "term": "non-REM sleep"
     }
   ],
   "related_identifiers": [
@@ -82,9 +82,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "629b3c6accb20f2200aa86e8f74b4ac0e45de6d6d6431ce9af3b6970728e5df7"
+  "source_hash": "a79610c92d9c03cc8109debcbaa42b7398c16b46670c566e0e457a502dfc7f01"
 }
